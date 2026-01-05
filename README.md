@@ -207,6 +207,6 @@ Improve latency handling for large concurrent sessions.
 
 👩‍💻 Author
 
-Meghana Gugulothu
-Collaborative Canvas Project – NIT Silchar
+Meghana Merugu  
+Collaborative Canvas Project  
 (2025)
